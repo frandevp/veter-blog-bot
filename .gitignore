@@ -1,0 +1,31 @@
+# Credenciales — NUNCA subir
+config.toml
+
+# Historial local y preview generado
+historial.json
+preview.html
+
+# Imagenes, zips y carpetas de archivos temporales
+fotos/
+fotos pagina web/
+media-images.zip
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.zip
+Captura*/
+Screenshot*/
+WhatsApp*/
+img*/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+*.egg-info/
+dist/
+build/

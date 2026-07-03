@@ -1,0 +1,19 @@
+[pexels]
+api_key = "TU_PEXELS_API_KEY"
+
+[anthropic]
+api_key = "sk-ant-..."
+
+[wordpress]
+url = "https://tu-web.es"
+username = "tu@email.com"
+app_password = "xxxx xxxx xxxx xxxx xxxx xxxx"
+
+[blog]
+# "draft" para revisar antes de publicar, "publish" para publicacion directa
+post_status = "publish"
+default_category = "Consejos veterinarios"
+
+[vercel]
+revalidate_url = "https://tu-web-nextjs.vercel.app/api/revalidate"
+revalidate_secret = "tu_secret_aqui"
